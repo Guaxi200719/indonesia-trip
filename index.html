@@ -5,9 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>印尼纵贯线 · 火山海岛科莫多</title>
 <link rel="icon" href="data:,">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:ital,wght@0,400;0,600;0,700;0,900;1,400;1,600&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
 <style>
 *,::before,::after{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-tap-highlight-color:transparent}
@@ -33,8 +30,8 @@ html{scroll-behavior:smooth;-webkit-tap-highlight-color:transparent}
   --alert:#d65a5a;
   --border:rgba(255,255,255,.12);
   --border-dark:rgba(0,0,0,.1);
-  --serif:'Noto Serif SC',serif;
-  --sans:'Noto Sans SC',system-ui,sans-serif;
+  --serif:Georgia,'Songti SC','STSong',serif;
+  --sans:-apple-system,BlinkMacSystemFont,'PingFang SC','Helvetica Neue',Arial,sans-serif;
 }
 
 body{font-family:var(--sans);background:var(--bg-dark);color:var(--ink);font-size:15px;line-height:1.8;font-weight:400;-webkit-font-smoothing:antialiased}
@@ -247,11 +244,11 @@ footer{padding:40px 0;text-align:center;font-size:12px;color:rgba(255,255,255,.4
 
 <section class="hero">
   <div class="hero-slides">
-    <div class="hero-slide active" style="background-image:url('images/hero-padar.jpg')" data-idx="0"></div>
-    <div class="hero-slide" style="background-image:url('images/bromo-sunrise.jpg')" data-idx="1"></div>
-    <div class="hero-slide" style="background-image:url('images/ijen-lake.jpg')" data-idx="2"></div>
-    <div class="hero-slide" style="background-image:url('images/kelingking.jpg')" data-idx="3"></div>
-    <div class="hero-slide" style="background-image:url('images/komodo-sunset.jpg')" data-idx="4"></div>
+    <div class="hero-slide active" data-bg="images/hero-padar.jpg" data-idx="0"></div>
+    <div class="hero-slide" data-bg="images/bromo-sunrise.jpg" data-idx="1"></div>
+    <div class="hero-slide" data-bg="images/ijen-lake.jpg" data-idx="2"></div>
+    <div class="hero-slide" data-bg="images/kelingking.jpg" data-idx="3"></div>
+    <div class="hero-slide" data-bg="images/komodo-sunset.jpg" data-idx="4"></div>
   </div>
   <div class="hero-dots" aria-label="Hero 图片切换">
     <button class="active" data-idx="0" aria-label="第 1 张"></button>
@@ -363,8 +360,8 @@ footer{padding:40px 0;text-align:center;font-size:12px;color:rgba(255,255,255,.4
         <h3>Bromo 日出 · 沙海 · 火山口 → Ijen</h3>
       </div>
       <div class="day-photos">
-        <img src="images/bromo-sunrise.jpg" alt="Bromo 日出">
-        <img src="images/bromo-sand.jpg" alt="Bromo 沙海">
+        <img loading="lazy" decoding="async" src="images/bromo-sunrise.jpg" alt="Bromo 日出">
+        <img loading="lazy" decoding="async" src="images/bromo-sand.jpg" alt="Bromo 沙海">
       </div>
       <ul class="timeline">
         <li><strong>03:00 出发</strong> · 乘吉普车前往 King Kong 观景台（约 40min）</li>
@@ -384,8 +381,8 @@ footer{padding:40px 0;text-align:center;font-size:12px;color:rgba(255,255,255,.4
         <h3>Ijen 蓝火 · 硫酸湖 → 轮渡 → 罗威纳</h3>
       </div>
       <div class="day-photos">
-        <img src="images/ijen-crater.jpg" alt="Ijen 蓝火">
-        <img src="images/ijen-lake.jpg" alt="Ijen 硫酸湖">
+        <img loading="lazy" decoding="async" src="images/ijen-crater.jpg" alt="Ijen 蓝火">
+        <img loading="lazy" decoding="async" src="images/ijen-lake.jpg" alt="Ijen 硫酸湖">
       </div>
       <ul class="timeline">
         <li><strong>01:00 起床</strong> · 02:00 开始登山（约 2h 到火山口）</li>
@@ -407,9 +404,9 @@ footer{padding:40px 0;text-align:center;font-size:12px;color:rgba(255,255,255,.4
         <h3>罗威纳追海豚 · Alas 梯田 · 乌布皇宫</h3>
       </div>
       <div class="day-photos three">
-        <img src="images/lovina-dolphins.jpg" alt="罗威纳海豚">
-        <img src="images/alas-swing.jpg" alt="Alas 梯田秋千">
-        <img src="images/ubud-palace.jpg" alt="乌布皇宫">
+        <img loading="lazy" decoding="async" src="images/lovina-dolphins.jpg" alt="罗威纳海豚">
+        <img loading="lazy" decoding="async" src="images/alas-swing.jpg" alt="Alas 梯田秋千">
+        <img loading="lazy" decoding="async" src="images/ubud-palace.jpg" alt="乌布皇宫">
       </div>
       <ul class="timeline">
         <li><strong>05:30 出海</strong> · 乘蜘蛛船追海豚，海上约 2h</li>
@@ -429,8 +426,8 @@ footer{padding:40px 0;text-align:center;font-size:12px;color:rgba(255,255,255,.4
         <h3>蓝梦岛体验潜 DSD 两潜</h3>
       </div>
       <div class="day-photos">
-        <img src="images/lembongan-dive.jpg" alt="蓝梦岛潜水">
-        <img src="images/kanawa.jpg" alt="Dream Beach">
+        <img loading="lazy" decoding="async" src="images/lembongan-dive.jpg" alt="蓝梦岛潜水">
+        <img loading="lazy" decoding="async" src="images/kanawa.jpg" alt="Dream Beach">
       </div>
       <ul class="timeline">
         <li><strong>08:00 酒店接</strong> · 前往 Sanur 码头（约 40min）</li>
@@ -451,9 +448,9 @@ footer{padding:40px 0;text-align:center;font-size:12px;color:rgba(255,255,255,.4
         <h3>佩妮达西线：精灵坠崖 · 天仙裂痕 · 天神浴池</h3>
       </div>
       <div class="day-photos three">
-        <img src="images/kelingking.jpg" alt="精灵坠崖">
-        <img src="images/broken-beach.jpg" alt="天仙裂痕">
-        <img src="images/angels-billabong.jpg" alt="天神浴池">
+        <img loading="lazy" decoding="async" src="images/kelingking.jpg" alt="精灵坠崖">
+        <img loading="lazy" decoding="async" src="images/broken-beach.jpg" alt="天仙裂痕">
+        <img loading="lazy" decoding="async" src="images/angels-billabong.jpg" alt="天神浴池">
       </div>
       <ul class="timeline">
         <li><strong>07:00 酒店接</strong> · 前往 Sanur 码头</li>
@@ -474,8 +471,8 @@ footer{padding:40px 0;text-align:center;font-size:12px;color:rgba(255,255,255,.4
         <h3>乌鲁瓦图情人崖 · Malini 悬崖餐厅 · Melasti 沙滩</h3>
       </div>
       <div class="day-photos">
-        <img src="images/uluwatu.jpg" alt="乌鲁瓦图情人崖">
-        <img src="images/melasti.jpg" alt="Melasti 沙滩">
+        <img loading="lazy" decoding="async" src="images/uluwatu.jpg" alt="乌鲁瓦图情人崖">
+        <img loading="lazy" decoding="async" src="images/melasti.jpg" alt="Melasti 沙滩">
       </div>
       <ul class="timeline">
         <li><strong>09:00 出发</strong> · 前往乌鲁瓦图（约 1h）</li>
@@ -496,8 +493,8 @@ footer{padding:40px 0;text-align:center;font-size:12px;color:rgba(255,255,255,.4
         <h3>巴厘岛 → 科莫多 · 包快艇日落团</h3>
       </div>
       <div class="day-photos">
-        <img src="images/lbj-harbor.jpg" alt="下拉布安港口">
-        <img src="images/komodo-sunset.jpg" alt="科莫多日落蝙蝠">
+        <img loading="lazy" decoding="async" src="images/lbj-harbor.jpg" alt="下拉布安港口">
+        <img loading="lazy" decoding="async" src="images/komodo-sunset.jpg" alt="科莫多日落蝙蝠">
       </div>
       <ul class="timeline">
         <li><strong>上午自由活动</strong> · 补觉、买伴手礼</li>
@@ -517,9 +514,9 @@ footer{padding:40px 0;text-align:center;font-size:12px;color:rgba(255,255,255,.4
         <h3>科莫多 6 景点包快艇一日游</h3>
       </div>
       <div class="day-photos three">
-        <img src="images/padar2.jpg" alt="帕达尔岛">
-        <img src="images/pink-beach.jpg" alt="粉红沙滩">
-        <img src="images/komodo-dragon.jpg" alt="科莫多龙">
+        <img loading="lazy" decoding="async" src="images/padar2.jpg" alt="帕达尔岛">
+        <img loading="lazy" decoding="async" src="images/pink-beach.jpg" alt="粉红沙滩">
+        <img loading="lazy" decoding="async" src="images/komodo-dragon.jpg" alt="科莫多龙">
       </div>
       <ul class="timeline">
         <li><strong>07:00 出发</strong> · 包快艇出海（MAC5 或同级）</li>
@@ -1079,8 +1076,16 @@ window.addEventListener('scroll',function(){
   var dots=document.querySelectorAll('.hero-dots button');
   if(!slides.length)return;
   var idx=0,interval;
+  function loadSlide(slide){
+    if(slide&&slide.dataset.bg&&!slide.dataset.loaded){
+      slide.style.backgroundImage="url('"+slide.dataset.bg+"')";
+      slide.dataset.loaded='1';
+    }
+  }
+  loadSlide(slides[0]);
   function show(i){
     idx=i;
+    loadSlide(slides[idx]);
     slides.forEach(function(s){s.classList.toggle('active',parseInt(s.dataset.idx)===idx)});
     dots.forEach(function(d){d.classList.toggle('active',parseInt(d.dataset.idx)===idx)});
   }
