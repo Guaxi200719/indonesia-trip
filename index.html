@@ -155,6 +155,15 @@ nav.scrolled .links a:hover{color:var(--gold)}
 .dark-card h4{font-family:var(--serif);font-size:18px;font-weight:600;color:#fff;margin-bottom:14px}
 .dark-card p{position:relative;padding-left:16px;font-size:14px;color:rgba(255,255,255,.7);line-height:1.8}
 .dark-card p::before{content:'';position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--gold)}
+.hotel-card{padding:0;overflow:hidden}
+.hotel-card .hotel-media{height:188px;overflow:hidden;background:#17241d}
+.hotel-gallery{display:grid;grid-template-columns:1.65fr 1fr;grid-template-rows:1fr 1fr;gap:6px;height:100%;background:#17241d}
+.hotel-gallery img{width:100%;height:100%;display:block;object-fit:cover;opacity:.92;transition:transform .35s ease,opacity .35s ease}
+.hotel-gallery .hotel-main{grid-row:1/3}
+.hotel-card:hover .hotel-media img{transform:scale(1.04);opacity:1}
+.hotel-card .hotel-body{padding:22px 26px 24px}
+.hotel-card .hotel-body h4{margin-bottom:10px}
+.hotel-card .hotel-caption{display:block;margin-top:14px;font-size:11px;color:rgba(255,255,255,.45);letter-spacing:.4px}
 
 /* ===== FLIGHTS ===== */
 .flight-list{display:grid;gap:16px}
@@ -308,16 +317,16 @@ footer{padding:40px 0;text-align:center;font-size:12px;color:rgba(255,255,255,.4
       </div>
       <div class="route-summary" id="routeSummary">
         <h3>全程路线</h3>
-        <p>深圳 → 泗水 → Bromo → Ijen → 轮渡至巴厘 → 罗威纳 → 乌布 → 蓝梦岛 → 佩妮达 → 乌鲁瓦图 → 科莫多 → 回国。</p>
+        <p>深圳 → 泗水 → Bromo → Ijen → 轮渡至巴厘 → 罗威纳 → 乌布 → 蓝梦岛 → 佩妮达夜宿 → 乌鲁瓦图 → 科莫多 → 回国。</p>
         <div class="route-days">
-          <div><strong>9/26</strong> 深圳→泗水</div>
-          <div><strong>9/27</strong> Bromo 日出→Ijen</div>
-          <div><strong>9/28</strong> Ijen 蓝火→罗威纳</div>
-          <div><strong>9/29</strong> 追海豚→Alas→乌布</div>
-          <div><strong>9/30</strong> 蓝梦岛 DSD 潜水</div>
-          <div><strong>10/1</strong> 佩妮达西线</div>
-          <div><strong>10/2</strong> 乌鲁瓦图→Melasti</div>
-          <div><strong>10/3</strong> 巴厘→科莫多日落团</div>
+          <div><strong>9/26</strong> 深圳→泗水（不住酒店）</div>
+          <div><strong>9/27</strong> Bromo 日出→Bobocabin Ijen</div>
+          <div><strong>9/28</strong> Ijen 蓝火→Padmasari Lovina</div>
+          <div><strong>9/29</strong> 追海豚→Alas→Biyukukung</div>
+          <div><strong>9/30</strong> 蓝梦岛 DSD→Daphila Cottage</div>
+          <div><strong>10/1</strong> 佩妮达西线→Holiday Inn Baruna</div>
+          <div><strong>10/2</strong> 库塔→乌鲁瓦图→Melasti</div>
+          <div><strong>10/3</strong> 巴厘→Katamaran Lombok→日落团</div>
           <div><strong>10/4</strong> 科莫多 6 景点</div>
           <div><strong>10/5</strong> 科莫多→雅加达→深圳</div>
         </div>
@@ -348,9 +357,9 @@ footer{padding:40px 0;text-align:center;font-size:12px;color:rgba(255,255,255,.4
         <li>吉隆坡转机，可在机场简餐/兑换少量印尼盾</li>
         <li><strong>亚航 AK678</strong> · 吉隆坡 KUL → 泗水 SUB · 约 2h40m</li>
         <li><strong>16:00 抵达泗水</strong> · 专车接机，直接前往 Bromo 山脚（约 3h）</li>
-        <li><strong>19:00 入住 Bromo 民宿</strong> · 早休息，凌晨出发看日出</li>
+        <li><strong>19:00 抵达 Bromo 山脚</strong> · 当晚不住酒店，车内/山脚休整，凌晨直接出发看日出</li>
       </ul>
-      <div class="day-note">建议将厚外套、充电宝、洗漱用品放在随身背包；Bromo 民宿条件有限，做好心理准备。</div>
+      <div class="day-note">建议将厚外套、充电宝、洗漱用品放在随身背包；D1 不安排酒店，减少泗水市区绕路和入住等待。</div>
     </div>
 
     <div class="day-item" id="day2">
@@ -368,8 +377,8 @@ footer{padding:40px 0;text-align:center;font-size:12px;color:rgba(255,255,255,.4
         <li><strong>04:30 日出</strong> · 拍摄 Bromo、Batok、Semeru 同框</li>
         <li>日出后吉普车穿越<strong>沙海</strong>，抵达火山口脚下</li>
         <li><strong>骑马或徒步</strong>登火山口阶梯，硫磺味浓烈建议戴口罩</li>
-        <li><strong>08:30 返回酒店</strong> · 早餐、洗漱、退房</li>
-        <li><strong>10:00 出发前往 Ijen</strong> · 车程约 4–5h，傍晚抵达 Ijen 山脚酒店</li>
+        <li><strong>08:30 返回山脚集合点</strong> · 早餐、洗漱、整理行李</li>
+        <li><strong>10:00 出发前往 Ijen</strong> · 车程约 4–5h，傍晚入住 <strong>Bobocabin Ijen Banyuwangi</strong></li>
       </ul>
       <div class="day-note">Bromo 凌晨气温约 5–10°C，务必穿厚外套；火山口阶梯陡峭，穿防滑鞋。</div>
     </div>
@@ -388,11 +397,11 @@ footer{padding:40px 0;text-align:center;font-size:12px;color:rgba(255,255,255,.4
         <li><strong>01:00 起床</strong> · 02:00 开始登山（约 2h 到火山口）</li>
         <li><strong>蓝火</strong> · 下到火山口底部看蓝色火焰，需戴防毒面具</li>
         <li><strong>硫酸湖</strong> · 日出后湖面呈翡翠色，矿工搬运硫磺出片</li>
-        <li><strong>07:00 返回酒店</strong> 早餐、补觉、退房</li>
+        <li><strong>07:00 返回 Bobocabin</strong> · 早餐、补觉、退房</li>
         <li><strong>10:00 前往外南梦码头</strong> · 车程约 1h</li>
         <li><strong>轮渡</strong> · Ketapang → Gilimanuk（约 1h），人车同船</li>
         <li>上岸后乘车沿北巴厘海岸线前往<strong>罗威纳</strong>（约 2h）</li>
-        <li><strong>16:00 入住罗威纳海滩酒店</strong></li>
+        <li><strong>16:00 入住 Padmasari Resort Lovina</strong></li>
       </ul>
       <div class="day-note">Ijen 徒步强度大，下坡伤膝，建议带登山杖；蓝火区域硫磺烟呛，不要久留。</div>
     </div>
@@ -414,7 +423,7 @@ footer{padding:40px 0;text-align:center;font-size:12px;color:rgba(255,255,255,.4
         <li><strong>09:30 出发前往乌布</strong></li>
         <li><strong>Alas 梯田俱乐部</strong> · 丛林秋千、无边泳池、梯田景观（约 2h）</li>
         <li><strong>13:00 乌布皇宫/乌布市场</strong> · 巴厘传统建筑与手工艺品</li>
-        <li><strong>15:00 入住乌布酒店</strong> · 自由活动，可逛周边咖啡馆</li>
+        <li><strong>15:00 入住 Biyukukung Suite & Spa</strong> · 自由活动，可逛周边咖啡馆</li>
       </ul>
       <div class="day-note">追海豚时海面风大，建议带薄外套；Alas 秋千需排队，建议早点到。</div>
     </div>
@@ -423,29 +432,30 @@ footer{padding:40px 0;text-align:center;font-size:12px;color:rgba(255,255,255,.4
       <div class="day-header">
         <div class="day-number">05</div>
         <div class="day-meta">9/30 Tue</div>
-        <h3>蓝梦岛体验潜 DSD 两潜</h3>
+        <h3>蓝梦岛体验潜 · 夜宿佩妮达</h3>
       </div>
       <div class="day-photos">
         <img loading="lazy" decoding="async" src="images/lembongan-dive.jpg" alt="蓝梦岛潜水">
         <img loading="lazy" decoding="async" src="images/kanawa.jpg" alt="Dream Beach">
       </div>
       <ul class="timeline">
-        <li><strong>08:00 酒店接</strong> · 前往 Sanur 码头（约 40min）</li>
+        <li><strong>08:00 从 Biyukukung Suite & Spa 出发</strong> · 前往 Sanur 码头（约 40min）</li>
         <li><strong>09:00 快船前往蓝梦岛</strong> · 约 30min</li>
         <li><strong>10:00 中文教练泳池教学</strong> · 学习装备使用与水下技巧</li>
         <li><strong>12:00 午餐</strong> · 岛上简餐</li>
         <li><strong>13:00 第一潜</strong> · Manta Point 看魔鬼鱼，约 45min</li>
         <li><strong>15:00 第二潜</strong> · Crystal Bay 珊瑚花园，约 45min</li>
-        <li><strong>17:00 返回南部酒店</strong> · 入住休息</li>
+        <li><strong>16:30 蓝梦岛 → 佩妮达</strong> · 岛间快艇衔接，约 30min</li>
+        <li><strong>18:00 入住 Daphila Cottage</strong> · 佩妮达岛，办理入住后休息</li>
       </ul>
-      <div class="day-note">DSD 无需潜水证，中文教练 1v2 带潜；蓝梦岛水流较强，务必紧跟教练；潜水后 24h 内不能坐飞机，行程已避开。</div>
+      <div class="day-note">DSD 无需潜水证，中文教练 1v2 带潜；蓝梦岛水流较强，务必紧跟教练；潜水后 24h 内不能坐飞机，今晚改为入住佩妮达岛 Daphila Cottage。</div>
     </div>
 
     <div class="day-item" id="day6">
       <div class="day-header">
         <div class="day-number">06</div>
         <div class="day-meta">10/1 Wed</div>
-        <h3>佩妮达西线：精灵坠崖 · 天仙裂痕 · 天神浴池</h3>
+        <h3>佩妮达西线 · 返回库塔</h3>
       </div>
       <div class="day-photos three">
         <img loading="lazy" decoding="async" src="images/kelingking.jpg" alt="精灵坠崖">
@@ -453,35 +463,35 @@ footer{padding:40px 0;text-align:center;font-size:12px;color:rgba(255,255,255,.4
         <img loading="lazy" decoding="async" src="images/angels-billabong.jpg" alt="天神浴池">
       </div>
       <ul class="timeline">
-        <li><strong>07:00 酒店接</strong> · 前往 Sanur 码头</li>
-        <li><strong>08:30 快船前往佩妮达</strong> · 约 45min</li>
-        <li><strong>09:30 精灵坠崖 Kelingking</strong> · T-Rex 悬崖，可徒步下沙滩（约 1h）</li>
+        <li><strong>07:30 Daphila Cottage 早餐</strong> · 司机到店接，直接开始西线</li>
+        <li><strong>09:00 精灵坠崖 Kelingking</strong> · T-Rex 悬崖，可徒步下沙滩（约 1h）</li>
         <li><strong>11:30 天仙裂痕 Broken Beach</strong> · 天然拱桥下碧绿 lagoon</li>
         <li><strong>12:30 午餐</strong> · 岛上简餐（炒饭/炒面+软饮）</li>
         <li><strong>13:30 天神浴池 Angel's Billabong</strong> · 天然无边泳池，注意潮汐</li>
-        <li><strong>15:00 返程</strong> · 快船回巴厘，入住南部酒店</li>
+        <li><strong>15:30 前往佩妮达码头</strong> · 快船返回 Sanur</li>
+        <li><strong>17:30 入住 Holiday Inn Express Baruna, an IHG Hotel</strong> · 库塔海边，连住两晚</li>
       </ul>
-      <div class="day-note">佩妮达路况颠簸，建议穿运动鞋；精灵坠崖下沙滩需 40min 陡峭徒步，量力而行。</div>
+      <div class="day-note">佩妮达路况颠簸，建议穿运动鞋；精灵坠崖下沙滩需 40min 陡峭徒步，量力而行；今晚入住库塔 Holiday Inn Express Baruna。</div>
     </div>
 
     <div class="day-item" id="day7">
       <div class="day-header">
         <div class="day-number">07</div>
         <div class="day-meta">10/2 Thu</div>
-        <h3>乌鲁瓦图情人崖 · Malini 悬崖餐厅 · Melasti 沙滩</h3>
+        <h3>库塔 → 乌鲁瓦图情人崖 · Melasti 沙滩</h3>
       </div>
       <div class="day-photos">
         <img loading="lazy" decoding="async" src="images/uluwatu.jpg" alt="乌鲁瓦图情人崖">
         <img loading="lazy" decoding="async" src="images/melasti.jpg" alt="Melasti 沙滩">
       </div>
       <ul class="timeline">
-        <li><strong>09:00 出发</strong> · 前往乌鲁瓦图（约 1h）</li>
+        <li><strong>08:30 从 Holiday Inn Express Baruna 出发</strong> · 库塔 → 乌鲁瓦图</li>
         <li><strong>10:00 乌鲁瓦图情人崖</strong> · 悬崖寺庙，注意猴子抢物品</li>
         <li><strong>12:00 Malini 悬崖餐厅</strong> · 自理午餐，悬崖海景位</li>
         <li><strong>14:00 滑翔伞（自理）</strong> · 可选体验，约 15min</li>
         <li><strong>15:30 悬崖公路</strong> · 车游打卡，悬崖与海岸线</li>
         <li><strong>17:00 Melasti 沙滩</strong> · 白沙碧海，日落时分最美</li>
-        <li><strong>18:30 返回酒店</strong></li>
+        <li><strong>18:30 返回 Holiday Inn Express Baruna</strong></li>
       </ul>
       <div class="day-note">情人崖猴子极多，眼镜、帽子、手机务必收好；Malini 餐厅建议提前订位。</div>
     </div>
@@ -498,11 +508,12 @@ footer{padding:40px 0;text-align:center;font-size:12px;color:rgba(255,255,255,.4
       </div>
       <ul class="timeline">
         <li><strong>上午自由活动</strong> · 补觉、买伴手礼</li>
-        <li><strong>11:00 送机</strong> · 前往登巴萨机场</li>
+        <li><strong>11:00 送机</strong> · Holiday Inn Express Baruna → 登巴萨机场</li>
         <li><strong>印尼鹰航 GA450</strong> · 登巴萨 DPS → 下拉布安 LBJ · 约 1h</li>
-        <li><strong>15:00 抵达下拉布安</strong> · 接机入住酒店</li>
+        <li><strong>15:00 抵达下拉布安</strong> · 接机前往 Katamaran Hotel &amp; Resort Lombok</li>
+        <li><strong>15:30 入住 Katamaran Hotel &amp; Resort Lombok</strong> · 海景房/泳池休息</li>
         <li><strong>16:00 包快艇日落团</strong> · Kelor 岛轻徒步 + Menjerite 浮潜 + Kalong 蝙蝠日落</li>
-        <li><strong>19:00 返回酒店</strong></li>
+        <li><strong>19:00 返回 Katamaran Hotel &amp; Resort Lombok</strong></li>
       </ul>
       <div class="day-note">日落团含浮潜装备与救生衣；Kalong 蝙蝠出没时间约 18:00–18:30。</div>
     </div>
@@ -593,28 +604,80 @@ footer{padding:40px 0;text-align:center;font-size:12px;color:rgba(255,255,255,.4
     <h2 class="section-title">下榻酒店</h2>
     <div class="cards-grid">
       <div class="dark-card">
-        <h4>Day 1 · Bromo 山脚民宿</h4>
-        <p>Bromo Permai / SM Bromo / Cafe Lava 或同级，方便凌晨出发看日出。</p>
+        <h4>Day 1 · 不住酒店</h4>
+        <p>抵达泗水后直接前往 Bromo 山脚，车内/山脚休整，凌晨直接出发看日出。</p>
       </div>
-      <div class="dark-card">
-        <h4>Day 2 · Ijen 山脚酒店</h4>
-        <p>Ijen View / Dremland 或同级，距离登山口约 1h 车程。</p>
+      <div class="dark-card hotel-card">
+        <div class="hotel-media"><div class="hotel-gallery">
+          <img class="hotel-main" loading="lazy" decoding="async" src="images/hotel-bobocabin-1.jpg" alt="Bobocabin Ijen Banyuwangi 山林小屋外观">
+          <img loading="lazy" decoding="async" src="images/hotel-bobocabin-2.jpg" alt="Bobocabin Ijen Banyuwangi 客房内部">
+          <img loading="lazy" decoding="async" src="images/hotel-bobocabin-3.jpg" alt="Bobocabin Ijen Banyuwangi 客房细节">
+        </div></div>
+        <div class="hotel-body">
+          <h4>Day 2 · Bobocabin Ijen Banyuwangi</h4>
+          <p>Ijen 山脚小屋，靠近登山入口，适合蓝火徒步前后休整。</p>
+          <span class="hotel-caption">酒店官方参考图 · 具体房型以预订确认单为准</span>
+        </div>
       </div>
-      <div class="dark-card">
-        <h4>Day 3 · 罗威纳海滩酒店</h4>
-        <p>Brits Resort Lovina / New Sunari 或同级，四钻，步行到码头。</p>
+      <div class="dark-card hotel-card">
+        <div class="hotel-media"><div class="hotel-gallery">
+          <img class="hotel-main" loading="lazy" decoding="async" src="images/hotel-padmasari-1.jpg" alt="Padmasari Resort Lovina 海边泳池">
+          <img loading="lazy" decoding="async" src="images/hotel-padmasari-2.jpg" alt="Padmasari Resort Lovina 家庭房">
+          <img loading="lazy" decoding="async" src="images/hotel-padmasari-3.jpg" alt="Padmasari Resort Lovina 屋顶景观">
+        </div></div>
+        <div class="hotel-body">
+          <h4>Day 3 · Padmasari Resort Lovina</h4>
+          <p>罗威纳海边度假村，泳池面海，方便第二天清晨出海追海豚。</p>
+          <span class="hotel-caption">酒店官方参考图 · 具体房型以预订确认单为准</span>
+        </div>
       </div>
-      <div class="dark-card">
-        <h4>Day 4 · 乌布酒店</h4>
-        <p>Best Western Premier Agung Resort Ubud Deluxe Room 或同级，四钻。</p>
+      <div class="dark-card hotel-card">
+        <div class="hotel-media"><div class="hotel-gallery">
+          <img class="hotel-main" loading="lazy" decoding="async" src="images/hotel-biyukukung-1.jpg" alt="Biyukukung Suite & Spa 稻田小屋">
+          <img loading="lazy" decoding="async" src="images/hotel-biyukukung-2.jpg" alt="Biyukukung Suite & Spa 稻田景观">
+          <img loading="lazy" decoding="async" src="images/hotel-biyukukung-3.jpg" alt="Biyukukung Suite & Spa 客房内部">
+        </div></div>
+        <div class="hotel-body">
+          <h4>Day 4 · Biyukukung Suite & Spa</h4>
+          <p>乌布稻田景观套房，位置靠近猴林与乌布市区。</p>
+          <span class="hotel-caption">酒店平台参考图 · 具体房型以预订确认单为准</span>
+        </div>
       </div>
-      <div class="dark-card">
-        <h4>Day 5 – Day 7 · 巴厘岛南部酒店</h4>
-        <p>Watermark / 101 / Episode 或同级，四钻，3 晚连住。</p>
+      <div class="dark-card hotel-card">
+        <div class="hotel-media"><div class="hotel-gallery">
+          <img class="hotel-main" loading="lazy" decoding="async" src="images/hotel-daphila-1.jpg" alt="Daphila Cottage 无边泳池">
+          <img loading="lazy" decoding="async" src="images/hotel-daphila-2.jpg" alt="Daphila Cottage 木屋夜景">
+          <img loading="lazy" decoding="async" src="images/hotel-daphila-3.jpg" alt="Daphila Cottage 客房内部">
+        </div></div>
+        <div class="hotel-body">
+          <h4>Day 5 · Daphila Cottage</h4>
+          <p>蓝梦岛潜水后衔接佩妮达，入住海边小屋，方便第二天跑西线。</p>
+          <span class="hotel-caption">酒店平台参考图 · 具体房型以预订确认单为准</span>
+        </div>
       </div>
-      <div class="dark-card">
-        <h4>Day 8 – Day 9 · 科莫多酒店</h4>
-        <p>Zasgo / Luwansa 或同级，四钻，2 晚连住。</p>
+      <div class="dark-card hotel-card">
+        <div class="hotel-media"><div class="hotel-gallery">
+          <img class="hotel-main" loading="lazy" decoding="async" src="images/hotel-holiday-inn-baruna-1.webp" alt="Holiday Inn Express Baruna 屋顶泳池">
+          <img loading="lazy" decoding="async" src="images/hotel-holiday-inn-baruna-2.jpg" alt="Holiday Inn Express Baruna 客房">
+          <img loading="lazy" decoding="async" src="images/hotel-holiday-inn-baruna-3.webp" alt="Holiday Inn Express Baruna 大堂">
+        </div></div>
+        <div class="hotel-body">
+          <h4>Day 6 – Day 7 · Holiday Inn Express Baruna, an IHG Hotel</h4>
+          <p>库塔海边两晚连住，靠近机场与 Segara Beach，适合作为南部行程和送机基地。</p>
+          <span class="hotel-caption">酒店官方参考图 · 具体房型以预订确认单为准</span>
+        </div>
+      </div>
+      <div class="dark-card hotel-card">
+        <div class="hotel-media"><div class="hotel-gallery">
+          <img class="hotel-main" loading="lazy" decoding="async" src="images/hotel-katamaran-lombok-1.jpg" alt="Katamaran Hotel &amp; Resort Lombok 海景套房阳台">
+          <img loading="lazy" decoding="async" src="images/hotel-katamaran-lombok-2.jpg" alt="Katamaran Hotel &amp; Resort Lombok 海边泳池与草坪">
+          <img loading="lazy" decoding="async" src="images/hotel-katamaran-lombok-3.jpg" alt="Katamaran Hotel &amp; Resort Lombok 海景客房">
+        </div></div>
+        <div class="hotel-body">
+          <h4>Day 8 – Day 9 · Katamaran Hotel &amp; Resort Lombok</h4>
+          <p>按最终预订名称展示；Day 8 日落团与 Day 9 六景点快艇均以酒店为衔接点。</p>
+          <span class="hotel-caption">酒店官方参考图 · 具体房型以预订确认单为准</span>
+        </div>
       </div>
     </div>
   </div>
@@ -671,7 +734,7 @@ footer{padding:40px 0;text-align:center;font-size:12px;color:rgba(255,255,255,.4
           <tr class="sub"><td></td><td>登巴萨 → 下拉布安</td><td>¥900</td></tr>
           <tr class="sub"><td></td><td>下拉布安 → 雅加达</td><td>¥1,200</td></tr>
           <tr class="sub"><td></td><td>雅加达 → 深圳</td><td>¥1,300</td></tr>
-          <tr><td>住宿</td><td>9 晚酒店（Bromo/Ijen/罗威纳/乌布/南部×3/科莫多×2）</td><td>¥1,800</td></tr>
+          <tr><td>住宿</td><td>8 晚酒店（Bobocabin/Padmasari/Biyukukung/Daphila/Holiday Inn×2/Katamaran×2）</td><td>¥1,800</td></tr>
           <tr><td>用车/船</td><td>泗水 Bromo/Ijen 包车 · 海狮</td><td>¥450</td></tr>
           <tr class="sub"><td></td><td>巴厘岛包车 6 天（含轮渡/快艇）</td><td>¥800</td></tr>
           <tr class="sub"><td></td><td>科莫多包快艇 2 天</td><td>¥1,200</td></tr>
@@ -791,6 +854,8 @@ window.addEventListener('scroll',function(){
     dps:{lat:-8.748,lon:115.167,name:'巴厘机场',type:'hub'},
     lem:{lat:-8.680,lon:115.450,name:'蓝梦岛',type:'major'},
     pen:{lat:-8.730,lon:115.540,name:'佩妮达',type:'major'},
+    keling:{lat:-8.750,lon:115.470,name:'精灵坠崖',type:'minor'},
+    kuta:{lat:-8.720,lon:115.170,name:'库塔',type:'major'},
     ulu:{lat:-8.829,lon:115.084,name:'乌鲁瓦图',type:'major'},
     melasti:{lat:-8.848,lon:115.152,name:'Melasti',type:'minor'},
     lbj:{lat:-8.486,lon:119.887,name:'下拉布安',type:'major'},
@@ -819,13 +884,17 @@ window.addEventListener('scroll',function(){
     {day:'d4',mode:'car',stops:['lov','danu'],path:[P('lov'),[-8.250,115.040],[-8.300,115.100],P('danu')],label:'罗威纳 → 水神庙'},
     {day:'d4',mode:'car',stops:['danu','alas'],path:[P('danu'),[-8.330,115.220],P('alas')],label:'水神庙 → Alas'},
     {day:'d4',mode:'car',stops:['alas','ubu'],path:[P('alas'),P('ubu')],label:'Alas → 乌布'},
+    {day:'d5',mode:'car',stops:['ubu','san'],path:[P('ubu'),[-8.620,115.260],P('san')],label:'Biyukukung → 沙努尔'},
     {day:'d5',mode:'boat',stops:['san','lem'],path:[P('san'),[-8.640,115.350],P('lem')],label:'沙努尔 → 蓝梦岛'},
-    {day:'d5',mode:'boat',stops:['lem','san'],path:[P('lem'),[-8.640,115.350],P('san')],label:'蓝梦岛 → 沙努尔'},
-    {day:'d6',mode:'boat',stops:['san','pen'],path:[P('san'),[-8.680,115.380],[-8.720,115.480],P('pen')],label:'沙努尔 → 佩妮达'},
-    {day:'d6',mode:'boat',stops:['pen','san'],path:[P('pen'),[-8.720,115.480],[-8.680,115.380],P('san')],label:'佩妮达 → 沙努尔'},
-    {day:'d7',mode:'car',stops:['san','ulu'],path:[P('san'),[-8.760,115.220],[-8.790,115.160],P('ulu')],label:'南部酒店 → 乌鲁瓦图'},
+    {day:'d5',mode:'boat',stops:['lem','pen'],path:[P('lem'),[-8.700,115.490],P('pen')],label:'蓝梦岛 → Daphila Cottage'},
+    {day:'d6',mode:'car',stops:['pen','keling'],path:[P('pen'),[-8.700,115.500],P('keling')],label:'Daphila Cottage → 精灵坠崖'},
+    {day:'d6',mode:'car',stops:['keling','pen'],path:[P('keling'),[-8.700,115.500],P('pen')],label:'佩妮达西线 → 码头'},
+    {day:'d6',mode:'boat',stops:['pen','san'],path:[P('pen'),[-8.720,115.380],P('san')],label:'佩妮达 → 沙努尔'},
+    {day:'d6',mode:'car',stops:['san','kuta'],path:[P('san'),[-8.700,115.220],P('kuta')],label:'沙努尔 → Holiday Inn Baruna'},
+    {day:'d7',mode:'car',stops:['kuta','ulu'],path:[P('kuta'),[-8.780,115.150],P('ulu')],label:'Holiday Inn Baruna → 乌鲁瓦图'},
     {day:'d7',mode:'car',stops:['ulu','melasti'],path:[P('ulu'),[-8.830,115.120],P('melasti')],label:'乌鲁瓦图 → Melasti'},
-    {day:'d7',mode:'car',stops:['melasti','san'],path:[P('melasti'),[-8.790,115.180],P('san')],label:'Melasti → 南部酒店'},
+    {day:'d7',mode:'car',stops:['melasti','kuta'],path:[P('melasti'),[-8.800,115.160],P('kuta')],label:'Melasti → Holiday Inn Baruna'},
+    {day:'d8',mode:'car',stops:['kuta','dps'],path:[P('kuta'),P('dps')],label:'Holiday Inn Baruna → 登巴萨机场'},
     {day:'d8',mode:'fly',stops:['dps','lbj'],path:[P('dps'),P('lbj')],label:'巴厘 → 下拉布安'},
     {day:'d8',mode:'boat',stops:['lbj','kel','men','kal'],path:[P('lbj'),P('kel'),P('men'),P('kal')],label:'日落团航线'},
     {day:'d9',mode:'boat',stops:['lbj','pad','pink','kom','man','tak','kan','lbj'],path:[P('lbj'),P('pad'),P('pink'),P('kom'),P('man'),P('tak'),P('kan'),P('lbj')],label:'科莫多 6 景点航线'},
@@ -843,13 +912,13 @@ window.addEventListener('scroll',function(){
   var labelOffsets={
     szx:[-12,18],kul:[-14,6],sub:[-16,-8],bro:[16,14],ije:[16,-8],ket:[14,18],gil:[-16,-8],
     lov:[14,-10],danu:[14,-12],alas:[14,-10],ubu:[14,14],san:[16,-10],dps:[-16,14],lem:[16,-8],pen:[16,14],
-    ulu:[-16,-8],melasti:[16,16],lbj:[16,-10],kel:[-18,-10],men:[14,-14],kal:[16,-10],pad:[16,16],
+    keling:[-18,14],kuta:[-18,-10],ulu:[-16,-8],melasti:[16,16],lbj:[16,-10],kel:[-18,-10],men:[14,-14],kal:[16,-10],pad:[16,16],
     pink:[-18,14],kom:[-18,-10],man:[-20,14],tak:[-20,-10],kan:[18,-10],cgk:[-16,14],hub:[16,-10]
   };
   var focusOffsets={
-    d5:{san:[18,-12],lem:[18,-10],dps:[-18,16]},
-    d6:{san:[18,-12],pen:[18,-10],dps:[-18,16]},
-    d7:{san:[18,-12],ulu:[-18,-10],melasti:[18,16]},
+    d5:{ubu:[18,14],san:[18,-12],lem:[18,-10],pen:[-18,14]},
+    d6:{pen:[18,-10],keling:[-20,14],san:[18,-12],kuta:[-18,-10]},
+    d7:{kuta:[-18,-10],ulu:[-18,-10],melasti:[18,16]},
     d9:{lbj:[18,-12],kel:[-22,-12],men:[20,-16],kal:[22,-12],pad:[18,20],pink:[-22,20],kom:[-26,-14],man:[-28,16],tak:[-28,-12],kan:[22,-12]},
     d10:{cgk:[-20,18],hub:[18,-12]}
   };
@@ -859,10 +928,10 @@ window.addEventListener('scroll',function(){
     d2:['约 260 km','包车 · 约 7h'],
     d3:['约 145 km','车 + 轮渡 · 约 5h30m'],
     d4:['约 90 km','包车 · 约 3h'],
-    d5:['约 60 km','快船往返 · 约 2h'],
-    d6:['约 110 km','船 + 岛内包车 · 约 4h'],
+    d5:['约 65 km','车 + 快船 · 约 2h30m'],
+    d6:['约 115 km','岛内包车 + 快船 · 约 5h'],
     d7:['约 70 km','包车 · 约 3h'],
-    d8:['约 600 km','航班 + 日落船 · 约 4h'],
+    d8:['约 605 km','酒店送机 + 航班 + 日落船'],
     d9:['约 90 km','快艇环线 · 约 8h'],
     d10:['约 1,460 km','航班 + 机场接驳 · 约 5h']
   };
@@ -952,7 +1021,7 @@ window.addEventListener('scroll',function(){
 
     svg.appendChild(g);
 
-    var titles={all:'印尼 10 天纵贯线',d1:'D1 深圳 → 吉隆坡 → 泗水',d2:'D2 泗水 → Bromo → Ijen',d3:'D3 Ijen → 轮渡 → 罗威纳',d4:'D4 罗威纳 → Alas → 乌布',d5:'D5 沙努尔 → 蓝梦岛 → 沙努尔',d6:'D6 沙努尔 → 佩妮达 → 沙努尔',d7:'D7 乌鲁瓦图 → Melasti',d8:'D8 巴厘 → 科莫多日落团',d9:'D9 科莫多 6 景点快艇',d10:'D10 科莫多 → 雅加达机场晚餐'};
+    var titles={all:'印尼 10 天纵贯线',d1:'D1 深圳 → 吉隆坡 → 泗水',d2:'D2 泗水 → Bromo → Ijen',d3:'D3 Ijen → 轮渡 → 罗威纳',d4:'D4 罗威纳 → Alas → 乌布',d5:'D5 乌布 → 蓝梦岛 → Daphila Cottage',d6:'D6 佩妮达西线 → Holiday Inn Baruna',d7:'D7 库塔 → 乌鲁瓦图 → Melasti',d8:'D8 库塔 → Katamaran Lombok → 科莫多日落团',d9:'D9 科莫多 6 景点快艇',d10:'D10 科莫多 → 雅加达机场晚餐'};
     svg.appendChild(el('text',{class:'map-title',x:24,y:32},titles[day]||titles.all));
     svg.appendChild(el('path',{class:'title-rule',d:'M 24 42 H 68'}));
     svg.appendChild(el('text',{class:'map-sub',x:24,y:58},focus?'当日区域 · 真实道路 / 航线 / 船线':'真实地理比例 · 聚焦印尼 · 入境段弱化'));
@@ -976,16 +1045,16 @@ window.addEventListener('scroll',function(){
     all:{
       title:'全程路线',
       desc:'深圳 → 泗水 → Bromo → Ijen → 轮渡至巴厘 → 罗威纳 → 乌布 → 蓝梦岛 → 佩妮达 → 乌鲁瓦图 → 科莫多 → 回国。',
-      days:[['9/26','深圳→泗水'],['9/27','Bromo 日出→Ijen'],['9/28','Ijen 蓝火→罗威纳'],['9/29','追海豚→Alas→乌布'],['9/30','蓝梦岛 DSD 潜水'],['10/1','佩妮达西线'],['10/2','乌鲁瓦图→Melasti'],['10/3','巴厘→科莫多日落团'],['10/4','科莫多 6 景点'],['10/5','科莫多→雅加达→深圳']]
+      days:[['9/26','深圳→泗水（不住酒店）'],['9/27','Bromo 日出→Bobocabin Ijen'],['9/28','Ijen 蓝火→Padmasari Lovina'],['9/29','追海豚→Alas→Biyukukung'],['9/30','蓝梦岛 DSD→Daphila Cottage'],['10/1','佩妮达西线→Holiday Inn Baruna'],['10/2','乌鲁瓦图→Melasti→Holiday Inn'],['10/3','巴厘→Katamaran Lombok→日落团'],['10/4','科莫多 6 景点'],['10/5','科莫多→雅加达→深圳']]
     },
-    d1:{title:'D1 · 深圳 → 吉隆坡 → 泗水',desc:'一天两飞，跨越南海抵达爪哇岛第二大城市泗水，随后直奔 Bromo 山脚。',days:[['深圳','宝安机场集合'],['吉隆坡','中转约 3h'],['泗水','接机前往 Bromo'],['Bromo','入住山脚民宿']]},
-    d2:{title:'D2 · 泗水 → Bromo → Ijen',desc:'凌晨出发 Bromo，看日出、穿沙海、登火山口，随后长途车前往 Ijen 山脚。',days:[['03:00','出发 Bromo'],['04:30','King Kong 观景台日出'],['08:30','返回酒店早餐'],['10:00','前往 Ijen 酒店']]},
-    d3:{title:'D3 · Ijen → 轮渡 → 罗威纳',desc:'凌晨登顶 Ijen 看蓝火与翡翠湖，白天乘轮渡从爪哇跨到巴厘岛，夜宿北海岸罗威纳。',days:[['01:00','Ijen 登山'],['04:00','蓝火/硫酸湖'],['10:00','外南梦码头'],['轮渡','Ketapang→Gilimanuk'],['16:00','罗威纳入住']]},
-    d4:{title:'D4 · 罗威纳 → Alas → 乌布',desc:'清晨出海追海豚，午后经 Alas 梯田俱乐部、乌布皇宫抵达乌布。',days:[['05:30','出海追海豚'],['09:30','前往乌布'],['Alas','梯田秋千/泳池'],['乌布','皇宫/市场'],['15:00','乌布酒店']]},
-    d5:{title:'D5 · 蓝梦岛潜水',desc:'中文教练 DSD 两潜，Manta Point 魔鬼鱼 + Crystal Bay 珊瑚花园。',days:[['08:00','酒店接'],['09:00','快船蓝梦岛'],['10:00','泳池教学'],['13:00','第一潜·Manta'],['15:00','第二潜·Crystal Bay'],['17:00','返回南部酒店']]},
-    d6:{title:'D6 · 佩妮达西线',desc:'精灵坠崖、天仙裂痕、天神浴池，佩妮达三大经典机位。',days:[['07:00','酒店接'],['08:30','快船佩妮达'],['09:30','精灵坠崖'],['11:30','天仙裂痕'],['13:30','天神浴池'],['15:00','返程']]},
-    d7:{title:'D7 · 乌鲁瓦图',desc:'情人崖、Malini 悬崖餐厅、滑翔伞、悬崖公路、Melasti 沙滩日落。',days:[['09:00','出发乌鲁瓦图'],['10:00','情人崖'],['12:00','Malini 午餐'],['14:00','滑翔伞'],['15:30','悬崖公路'],['17:00','Melasti 日落']]},
-    d8:{title:'D8 · 巴厘 → 科莫多',desc:'上午送机飞下拉布安，下午包快艇日落团：Kelor、Menjerite、Kalong 蝙蝠。',days:[['上午','自由活动'],['11:00','送机'],['15:00','抵达下拉布安'],['16:00','日落团出海'],['19:00','返回酒店']]},
+    d1:{title:'D1 · 深圳 → 吉隆坡 → 泗水',desc:'一天两飞抵达泗水，随后直奔 Bromo 山脚，当晚不住酒店。',days:[['深圳','宝安机场集合'],['吉隆坡','中转约 3h'],['泗水','接机前往 Bromo'],['Bromo','山脚休整，凌晨出发']]},
+    d2:{title:'D2 · 泗水 → Bromo → Ijen',desc:'凌晨出发 Bromo，看日出、穿沙海、登火山口，随后前往 Ijen 并入住 Bobocabin Ijen Banyuwangi。',days:[['03:00','出发 Bromo'],['04:30','King Kong 观景台日出'],['08:30','山脚早餐/整理'],['10:00','前往 Ijen'],['傍晚','入住 Bobocabin']]},
+    d3:{title:'D3 · Ijen → 轮渡 → 罗威纳',desc:'凌晨登顶 Ijen 看蓝火与翡翠湖，白天乘轮渡从爪哇跨到巴厘岛，入住 Padmasari Resort Lovina。',days:[['01:00','Ijen 登山'],['04:00','蓝火/硫酸湖'],['10:00','外南梦码头'],['轮渡','Ketapang→Gilimanuk'],['16:00','Padmasari 入住']]},
+    d4:{title:'D4 · 罗威纳 → Alas → 乌布',desc:'清晨出海追海豚，午后经 Alas 梯田俱乐部、乌布皇宫抵达乌布，入住 Biyukukung Suite & Spa。',days:[['05:30','出海追海豚'],['09:30','前往乌布'],['Alas','梯田秋千/泳池'],['乌布','皇宫/市场'],['15:00','Biyukukung 入住']]},
+    d5:{title:'D5 · 蓝梦岛潜水 → Daphila Cottage',desc:'中文教练 DSD 两潜，晚上衔接佩妮达岛，入住 Daphila Cottage。',days:[['08:00','Biyukukung 出发'],['09:00','快船蓝梦岛'],['10:00','泳池教学'],['13:00','第一潜·Manta'],['15:00','第二潜·Crystal Bay'],['18:00','Daphila 入住']]},
+    d6:{title:'D6 · 佩妮达西线 → 库塔',desc:'从 Daphila Cottage 出发跑西线，下午返回巴厘本岛，入住 Holiday Inn Express Baruna。',days:[['07:30','Daphila 出发'],['09:00','精灵坠崖'],['11:30','天仙裂痕'],['13:30','天神浴池'],['15:30','返程快船'],['17:30','Holiday Inn 入住']]},
+    d7:{title:'D7 · 乌鲁瓦图',desc:'从 Holiday Inn Express Baruna 出发，游览情人崖、悬崖公路与 Melasti 沙滩日落。',days:[['08:30','库塔出发'],['10:00','情人崖'],['12:00','Malini 午餐'],['14:00','滑翔伞'],['15:30','悬崖公路'],['17:00','Melasti 日落'],['18:30','返回 Holiday Inn']]},
+    d8:{title:'D8 · 巴厘 → 科莫多',desc:'从 Holiday Inn Express Baruna 送机飞下拉布安，入住 Katamaran Hotel & Resort Lombok 后参加日落团。',days:[['上午','自由活动'],['11:00','酒店送机'],['15:00','抵达下拉布安'],['15:30','Katamaran 入住'],['16:00','日落团出海'],['19:00','返回 Katamaran']]},
     d9:{title:'D9 · 科莫多 6 景点',desc:'帕达尔、粉红沙滩、科莫多寻龙、Manta、Taka、Kanawa。',days:[['07:00','出海'],['08:00','帕达尔'],['10:00','粉红沙滩'],['11:30','科莫多寻龙'],['14:00','Manta'],['15:00','Taka'],['16:00','Kanawa']]},
     d10:{title:'D10 · 科莫多 → 雅加达 → 深圳',desc:'中午飞雅加达，傍晚在机场旁 AirportHUB 晚餐，21:00 前回 T3，00:00 飞深圳。',days:[['11:00','退房送机'],['17:00','抵达 CGK'],['18:00','AirportHUB 晚餐'],['20:15','返回 T3'],['00:00','飞深圳']]}
   };
@@ -1017,10 +1086,10 @@ window.addEventListener('scroll',function(){
   var status=document.getElementById('actualMapStatus');
   var map=null, markers=null, lines=null, currentDay='all', loading=false;
   var actualPts={
-    szx:[22.5431,114.0579,'深圳'],kul:[3.139,101.6869,'吉隆坡'],sub:[-7.2575,112.7521,'泗水'],bro:[-7.9425,112.953,'Bromo'],ije:[-8.058,114.242,'Ijen'],ket:[-8.15,114.43,'外南梦'],gil:[-8.16,114.42,'吉利马努克'],lov:[-8.16,115.03,'罗威纳'],danu:[-8.27,115.17,'水神庙'],ubu:[-8.51,115.26,'乌布'],lem:[-8.68,115.44,'蓝梦岛'],pen:[-8.73,115.54,'佩妮达'],dps:[-8.74,115.17,'登巴萨'],ulu:[-8.83,115.10,'乌鲁瓦图'],melasti:[-8.85,115.13,'Melasti'],lbj:[-8.49,119.89,'下拉布安'],kel:[-8.43,119.56,'Kelor'],men:[-8.45,119.60,'Menjerite'],kal:[-8.45,119.77,'Kalong'],pad:[-8.66,119.64,'帕达尔'],pink:[-8.69,119.53,'粉红沙滩'],kom:[-8.54,119.49,'科莫多'],man:[-8.57,119.32,'Manta'],tak:[-8.64,119.30,'Taka'],kan:[-8.41,119.72,'Kanawa'],jkt:[-6.2088,106.8456,'雅加达']
+    szx:[22.5431,114.0579,'深圳'],kul:[3.139,101.6869,'吉隆坡'],sub:[-7.2575,112.7521,'泗水'],bro:[-7.9425,112.953,'Bromo'],ije:[-8.058,114.242,'Ijen'],ket:[-8.15,114.43,'外南梦'],gil:[-8.16,114.42,'吉利马努克'],lov:[-8.16,115.03,'罗威纳'],danu:[-8.27,115.17,'水神庙'],ubu:[-8.51,115.26,'乌布'],san:[-8.69,115.26,'沙努尔'],lem:[-8.68,115.44,'蓝梦岛'],pen:[-8.73,115.54,'佩妮达'],keling:[-8.75,115.47,'精灵坠崖'],kuta:[-8.72,115.17,'库塔'],dps:[-8.74,115.17,'登巴萨'],ulu:[-8.83,115.10,'乌鲁瓦图'],melasti:[-8.85,115.13,'Melasti'],lbj:[-8.49,119.89,'下拉布安'],kel:[-8.43,119.56,'Kelor'],men:[-8.45,119.60,'Menjerite'],kal:[-8.45,119.77,'Kalong'],pad:[-8.66,119.64,'帕达尔'],pink:[-8.69,119.53,'粉红沙滩'],kom:[-8.54,119.49,'科莫多'],man:[-8.57,119.32,'Manta'],tak:[-8.64,119.30,'Taka'],kan:[-8.41,119.72,'Kanawa'],jkt:[-6.2088,106.8456,'雅加达']
   };
-  var segs=[['szx','kul','fly'],['kul','sub','fly'],['sub','bro','car'],['bro','ije','car'],['ije','ket','car'],['ket','gil','ferry'],['gil','lov','car'],['lov','danu','car'],['danu','ubu','car'],['dps','lem','boat'],['lem','pen','boat'],['pen','lem','boat'],['lem','dps','boat'],['dps','ulu','car'],['ulu','melasti','car'],['dps','lbj','fly'],['lbj','kel','boat'],['kel','men','boat'],['men','kal','boat'],['kal','pad','boat'],['pad','pink','boat'],['pink','kom','boat'],['kom','man','boat'],['man','tak','boat'],['tak','kan','boat'],['kan','lbj','boat'],['lbj','jkt','fly']];
-  var daySegs={all:segs.map(function(s){return s[0]+'-'+s[1]}),d1:['szx-kul','kul-sub'],d2:['sub-bro','bro-ije'],d3:['ije-ket','ket-gil','gil-lov'],d4:['lov-danu','danu-ubu'],d5:['dps-lem','lem-dps'],d6:['lem-pen','pen-lem'],d7:['dps-ulu','ulu-melasti'],d8:['dps-lbj','lbj-kel','kel-men','men-kal'],d9:['lbj-pad','pad-pink','pink-kom','kom-man','man-tak','tak-kan','kan-lbj'],d10:['lbj-jkt']};
+  var segs=[['szx','kul','fly'],['kul','sub','fly'],['sub','bro','car'],['bro','ije','car'],['ije','ket','car'],['ket','gil','ferry'],['gil','lov','car'],['lov','danu','car'],['danu','ubu','car'],['ubu','san','car'],['san','lem','boat'],['lem','pen','boat'],['pen','keling','car'],['keling','pen','car'],['pen','san','boat'],['san','kuta','car'],['kuta','ulu','car'],['ulu','melasti','car'],['melasti','kuta','car'],['kuta','dps','car'],['dps','lbj','fly'],['lbj','kel','boat'],['kel','men','boat'],['men','kal','boat'],['kal','pad','boat'],['pad','pink','boat'],['pink','kom','boat'],['kom','man','boat'],['man','tak','boat'],['tak','kan','boat'],['kan','lbj','boat'],['lbj','jkt','fly']];
+  var daySegs={all:segs.map(function(s){return s[0]+'-'+s[1]}),d1:['szx-kul','kul-sub'],d2:['sub-bro','bro-ije'],d3:['ije-ket','ket-gil','gil-lov'],d4:['lov-danu','danu-ubu'],d5:['ubu-san','san-lem','lem-pen'],d6:['pen-keling','keling-pen','pen-san','san-kuta'],d7:['kuta-ulu','ulu-melasti','melasti-kuta'],d8:['kuta-dps','dps-lbj','lbj-kel','kel-men','men-kal'],d9:['lbj-pad','pad-pink','pink-kom','kom-man','man-tak','tak-kan','kan-lbj'],d10:['lbj-jkt']};
   function showStatus(text){if(status){status.hidden=false;status.innerHTML='<strong>实际地图版本</strong>'+text}}
   function initMap(){
     if(!window.TMap){showKeyNotice('SDK');return}
